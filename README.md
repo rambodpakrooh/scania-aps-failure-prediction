@@ -29,6 +29,7 @@ The dataset contains missing values, which are represented as `na` in the origin
 - Python
 - Pandas
 - NumPy
+- Scipy
 - Scikit-learn
 - XGBoost
 - Matplotlib
